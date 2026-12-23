@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veri kaynakları ve atıflar | GeoAsistan</title>
+<meta name="description" content="GeoAsistan’ın kullandığı OpenStreetMap, Open-Meteo, USGS ve Mapzen verileri: ne için kullanıldıkları, ne kadar güncel oldukları ve lisansları.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+
+<link rel="canonical" href="https://geoasistan.github.io/veri-kaynaklari/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GeoAsistan">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Veri kaynakları ve atıflar | GeoAsistan">
+<meta property="og:description" content="GeoAsistan’ın kullandığı OpenStreetMap, Open-Meteo, USGS ve Mapzen verileri: ne için kullanıldıkları, ne kadar güncel oldukları ve lisansları.">
+<meta property="og:url" content="https://geoasistan.github.io/veri-kaynaklari/">
+<meta property="og:image" content="https://geoasistan.github.io/varlik/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GeoAsistan: Nereye kurulacağını sor, haritada gör.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b2a33">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../varlik/simge.png" type="image/png" sizes="256x256">
+<link rel="apple-touch-icon" href="../varlik/simge-180.png">
+<link rel="preload" href="../varlik/onest.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../varlik/stil.css?272e69b2">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GeoAsistan", "item": "https://geoasistan.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Veri kaynakları", "item": "https://geoasistan.github.io/veri-kaynaklari/"}]}]}</script>
+<script src="../varlik/site.js?272e69b2" defer></script>
+</head>
+<body class="s-veri-kaynaklari">
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust">
+  <div class="ic">
+    <a class="marka" href="../"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M2 27 12 11l6 8 4-6 10 14z" fill="#ff7a3d"/><circle cx="24" cy="7" r="3" fill="#7cc3c0"/></svg>GeoAsistan</a>
+    <button class="menu-dugme" aria-expanded="false" aria-controls="menu" hidden>Menü</button>
+    <nav id="menu" aria-label="Ana menü"><ul><li><a href="../ozellikler/">Özellikler</a></li><li><a href="../veri-kaynaklari/" aria-current=page>Veri kaynakları</a></li><li><a href="../sss/">Sorular</a></li></ul></nav>
+    <a class="dugme kucuk" href="../indir/">İndir</a>
+  </div>
+</header>
+<main id="icerik" tabindex="-1">
+<section class="sayfa-bas"><div class="ic"><h1>Veri nereden geliyor</h1><p class="giris">GeoAsistan kendi verisini üretmez. Açık kaynaklardan aldığını birleştirip puanlar.</p></div></section>
+<div class="ic metin genis">
+  <h2>Kaynaklar ve güncellik</h2>
+  <div class="kaydir" tabindex="0" role="region" aria-label="Kaynaklar tablosu"><table>
+    <thead><tr><th scope="col">Veri</th><th scope="col">Kaynak</th><th scope="col">Güncellik</th><th scope="col">Lisans</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Yollar, yapılar, arazi, enerji hatları</th><td><a href="https://www.openstreetmap.org/copyright">OpenStreetMap katkıcıları</a>, Overpass sunucuları üzerinden</td><td>Bilgisayarında 3 gün saklanır</td><td>ODbL</td></tr>
+      <tr><th scope="row">Yer adı arama</th><td><a href="https://nominatim.org/">Nominatim</a> (OpenStreetMap Vakfı)</td><td>Her yeni yer için</td><td>ODbL</td></tr>
+      <tr><th scope="row">Hava, güneşlenme, rüzgâr</th><td><a href="https://open-meteo.com/">Open-Meteo</a></td><td>Hava anlık, iklim geçen yılın ortalaması</td><td>CC BY 4.0</td></tr>
+      <tr><th scope="row">Depremler</th><td><a href="https://earthquake.usgs.gov/">USGS</a></td><td>Son 30 gün, 2,5 ve üzeri</td><td>Kamu malı</td></tr>
+      <tr><th scope="row">Yükseklik</th><td><a href="https://registry.opendata.aws/terrain-tiles/">Mapzen arazi karoları</a>, AWS</td><td>Sabit</td><td>Aşağıdaki atıflar</td></tr>
+      <tr><th scope="row">Harita görünümü</th><td><a href="https://openfreemap.org">OpenFreeMap</a>, <a href="https://www.openmaptiles.org/">OpenMapTiles</a></td><td>Düzenli güncellenir</td><td>ODbL, CC BY</td></tr>
+    </tbody></table></div>
+  <h2>Hesaba katılmayanlar</h2>
+  <p>İmar planı, tapu ve mülkiyet, boş arsa, kira ve satış fiyatı, zemin etüdü, diri fay hatları ve elektrik şebekesinin boş kapasitesi. Bunlar için belediyeye, tapu müdürlüğüne, dağıtım şirketine ve uzman mühendise başvurmak gerekir.</p>
+  <p>OpenStreetMap gönüllülerin katkısıyla büyür. Haritaya işlenmemiş bir tesis ya da yol sonuçta görünmez. Depremler için Türkiye’nin resmî kaynağı AFAD’dır.</p>
+  <h2>Uygulanan değişiklik</h2>
+  <p>Open-Meteo ve OpenStreetMap verileri uygunluk puanına dönüştürülür, birleştirilir ve yuvarlanır. Puanlar GeoAsistan’a aittir, veri sağlayıcıların görüşünü yansıtmaz.</p>
+  <h2>Yükseklik verisi atıfları</h2>
+  <p>Türkiye için kullanılan veriler:</p>
+  <ul lang="en"><li>Europe terrain data produced using Copernicus data and information funded by the European Union - EU-DEM layers</li><li>Global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey</li><li>Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration</li></ul>
+  <p>Diğer ülkelerin atıfları <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen arazi verisinin tam listesinde</a>.</p>
+  <h2>Yazılım</h2>
+  <p>Harita <a href="https://maplibre.org/">MapLibre GL JS</a> ile çizilir (BSD 3-Clause). Yazı tipi <a href="https://github.com/googlefonts/onest">Onest</a>’tir, <a href="../varlik/Onest-OFL.txt">SIL Open Font License</a> ile dağıtılır. Uygulama Python ile yazılmış, PyInstaller ile paketlenmiştir.</p>
+</div>
+
+</main>
+<footer class="alt">
+  <div class="ic">
+    <div>
+      <p class="marka"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M2 27 12 11l6 8 4-6 10 14z" fill="#ff7a3d"/><circle cx="24" cy="7" r="3" fill="#7cc3c0"/></svg>GeoAsistan</p>
+      <p>Sonuçlar ön elemedir. Yatırım, imar ya da mühendislik kararı yerine geçmez.</p>
+    </div>
+    <nav aria-label="Ürün"><h2>Ürün</h2><ul><li><a href="../ozellikler/">Özellikler</a></li><li><a href="../indir/">İndir</a></li><li><a href="../sss/">Sık sorulan sorular</a></li></ul></nav>
+    <nav aria-label="Bilgi"><h2>Bilgi</h2><ul><li><a href="../veri-kaynaklari/">Veri kaynakları ve atıflar</a></li><li><a href="../gizlilik/">Gizlilik</a></li><li><a href="../kosullar/">Kullanım koşulları</a></li></ul></nav>
+    <p class="atif">Harita verisi © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap katkıcıları</a> (ODbL), harita © <a href="https://openfreemap.org">OpenFreeMap</a> © <a href="https://www.openmaptiles.org/">OpenMapTiles</a>. Hava ve iklim: <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0). Yükseklik: Mapzen / AWS. Deprem: USGS. GeoAsistan bu kuruluşlarla bağlantılı değildir.</p>
+    <p class="atif">© 2026 GeoAsistan. Bu site çerez kullanmaz.</p>
+  </div>
+</footer>
+</body>
+</html>
