@@ -59,8 +59,12 @@ main:focus{outline:0}
 .demo figcaption p{margin:0}.puan{white-space:nowrap;color:var(--soluk)}.puan b{font-size:60px;line-height:1;letter-spacing:-.04em;color:var(--petrol)}
 .dipnot{font-size:15px;color:var(--soluk);margin:18px 4px 0}
 
+/* tanıtım videosu */
+.film{padding-top:var(--bosluk)}.film h2{margin-bottom:28px}
+.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:16px;background:#000;box-shadow:0 2px 4px #0b2a331f,0 30px 70px #0b2a3347}
+
 /* yapı türleri */
-.yapilar{background:var(--petrol);color:#eefafa;margin-top:var(--bosluk);padding:var(--bosluk) 0}
+.yapilar{overflow-x:clip;background:var(--petrol);color:#eefafa;margin-top:var(--bosluk);padding:var(--bosluk) 0}
 .yapilar h2{color:#fff;max-width:15em}.yapilar .giris{margin-top:18px}
 .akan{list-style:none;margin:clamp(32px,5vw,60px) 0;padding:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:.1em clamp(16px,2.4vw,34px);font-size:clamp(20px,2.5vw,32px);line-height:1.35;letter-spacing:-.02em;color:#cdebea}
 .akan .b{font-size:1.7em;font-weight:650;color:#fff;line-height:1.15}
@@ -129,7 +133,7 @@ details p{padding-bottom:10px}
   .ust .marka{margin-right:auto}.menu-dugme{margin:0}.ust nav a{font-size:18px;padding:0 4px}
   .kahraman{min-height:0;padding:44px 0 270px}.demo{margin-top:-235px}.dugme:not(.kucuk){flex:1 1 100%}
   .sekmeler{gap:6px}.sekmeler button{font-size:15px;padding:8px 14px}
-  .demo figure img{border-radius:10px;height:96vw;object-fit:cover;object-position:88% 50%}
+  .film video{border-radius:10px}.demo figure img{border-radius:10px;height:96vw;object-fit:cover;object-position:88% 50%}
   .demo figcaption{flex-direction:column-reverse;align-items:flex-start}
   .veri dl div{grid-template-columns:1fr}
 }
