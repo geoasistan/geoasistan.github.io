@@ -145,3 +145,4 @@ details p{padding-bottom:10px}
 }}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 @media(forced-colors:active){.dugme,.sekmeler button{border:1px solid}.sekmeler [aria-selected=true]{outline:3px solid Highlight}}
+.kahraman .kucuk-not a{color:#fff;text-decoration:underline;text-underline-offset:3px}

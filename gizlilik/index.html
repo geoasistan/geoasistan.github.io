@@ -24,9 +24,9 @@
 <link rel="icon" href="../varlik/simge.png" type="image/png" sizes="256x256">
 <link rel="apple-touch-icon" href="../varlik/simge-180.png">
 <link rel="preload" href="../varlik/onest.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../varlik/stil.css?272e69b2">
+<link rel="stylesheet" href="../varlik/stil.css?130c3daf">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GeoAsistan", "item": "https://geoasistan.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Gizlilik", "item": "https://geoasistan.github.io/gizlilik/"}]}]}</script>
-<script src="../varlik/site.js?272e69b2" defer></script>
+<script src="../varlik/site.js?130c3daf" defer></script>
 </head>
 <body class="s-gizlilik">
 <a class="atla" href="#icerik">İçeriğe geç</a>
@@ -39,16 +39,16 @@
   </div>
 </header>
 <main id="icerik" tabindex="-1">
-<section class="sayfa-bas"><div class="ic"><h1>Gizlilik ve KVKK aydınlatma metni</h1><p class="giris">Kısaca: hesap açmazsın, çerez kullanmayız, seni izlemeyiz. Uygulamaya yazdığın sorular bize ulaşmaz.</p></div></section>
+<section class="sayfa-bas"><div class="ic"><h1>Gizlilik ve KVKK aydınlatma metni</h1><p class="giris">Kısaca: hesap açmazsın, çerez kullanmayız, seni izlemeyiz. Uygulamaya yazdıkların bize ulaşmaz. Yapay zekâ varsayılan olarak kendi bilgisayarında çalışır.</p></div></section>
 <div class="ic metin">
-  <p>Son güncelleme: 23 Aralık 2026</p>
+  <p>Son güncelleme: 24 Aralık 2026</p>
   <h2>Veri sorumlusu</h2>
   <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında veri sorumlusu: Mustafa İ. Kurt. İletişim: <a href="mailto:yumustafa74@gmail.com">yumustafa74@gmail.com</a>.</p>
   <h2>Bu web sitesi</h2>
   <p>Site çerez, analiz aracı, reklam ya da form içermez. Yazı tipi ve görseller de sitenin kendisinden yüklenir. Bu nedenle çerez onayı istemiyoruz.</p>
   <p>Site <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages (GitHub, Inc., ABD)</a> üzerinde barındırılır. Her web sunucusunda olduğu gibi, sayfayı açtığında IP adresin ve tarayıcı bilgin barındırma sağlayıcısına ulaşır. Sağlayıcı bunları güvenlik ve hizmetin çalışması için kendi politikasına göre işler. Bu kayıtlara biz erişmiyoruz. Sunucular yurt dışında olabilir.</p>
   <h2>GeoAsistan uygulaması</h2>
-  <p>Yazdığın cümle kendi bilgisayarında çözülür. Yanıt için gereken veriyi uygulama doğrudan aşağıdaki servislerden ister. Her servis, bağlantı kurulduğu için IP adresini görür.</p>
+  <p>Yanıt için gereken veriyi uygulama doğrudan aşağıdaki servislerden ister. Her servis, bağlantı kurulduğu için IP adresini görür.</p>
   <div class="kaydir" tabindex="0" role="region" aria-label="Uygulamanın bağlandığı servisler"><table>
     <thead><tr><th scope="col">Servis</th><th scope="col">Gönderilen</th><th scope="col">Neden</th></tr></thead>
     <tbody>
@@ -57,11 +57,17 @@
       <tr><th scope="row">Open-Meteo</th><td>Bölgenin koordinatları</td><td>Hava, güneş ve rüzgâr</td></tr>
       <tr><th scope="row">USGS</th><td>Bölgenin koordinatları</td><td>Deprem kayıtları</td></tr>
       <tr><th scope="row">OpenFreeMap, Amazon Web Services</th><td>Baktığın harita bölümü</td><td>Harita ve yükseklik görüntüsü</td></tr>
-      <tr><th scope="row">Google Fonts, unpkg</th><td>Ek bilgi gönderilmez</td><td>Yazı tipi ve harita kitaplığı</td></tr>
+      <tr><th scope="row">Bu site (GitHub Pages)</th><td>Ek bilgi gönderilmez</td><td>Yer arama servisinin güncel adresini öğrenmek</td></tr>
+      <tr><th scope="row">Anthropic (ABD)</th><td>Yazışman, seçtiğin alan ya da nokta, analiz sonuçları ve kendi API anahtarın</td><td>Yalnızca ayarlardan Claude’u seçersen</td></tr>
       <tr><th scope="row">Google Haritalar</th><td>Seçtiğin noktanın koordinatı</td><td>Yalnızca bağlantıya tıklarsan</td></tr>
     </tbody></table></div>
+  <h3>Yapay zekâ</h3>
+  <p><strong>Bu bilgisayarda (varsayılan).</strong> Sorularını, bilgisayarına kurduğun Ollama programındaki model yanıtlar. Yazışman dışarı gönderilmez. Yanıt için bir yer aranırsa yalnızca yer adı ve koordinatlar yukarıdaki harita servislerine gider. Model bir kez Ollama’nın sunucusundan indirilir.</p>
+  <p><strong>Claude (isteğe bağlı).</strong> Kendi Anthropic hesabının anahtarını girip Claude’u seçersen yazışman ve harita sonuçların yanıt üretmek için Anthropic’in yurt dışındaki sunucularına gider. Bu hizmeti kendi hesabınla, Anthropic’in <a href="https://www.anthropic.com/legal/commercial-terms">koşulları</a> ve <a href="https://www.anthropic.com/legal/privacy">gizlilik politikası</a> altında kullanırsın. Anthropic, kullanılan modele göre içeriği güvenlik amacıyla 30 güne kadar saklar. Ayarlardan başka seçeneğe geçtiğinde gönderim durur.</p>
+  <p>API anahtarın Windows’ta hesabına özel şifrelenerek yalnızca bilgisayarında saklanır, ayarlardan silebilirsin. Pardus sürümünde ortak kullanılan akıllı tahtalar düşünülerek diske hiç yazılmaz, uygulama kapanınca silinir. Anahtar bize ulaşmaz. Sohbet geçmişi diske yazılmaz, uygulama kapanınca silinir.</p>
+  <h3>Bilgisayarında kalanlar</h3>
   <p>Uygulama cihazının konumunu istemez. Bir yeri “burada” diye sorduğunda haritada tıkladığın nokta kullanılır. Soru alanına ad, telefon ya da kimlik numarası gibi kişisel bilgi yazma.</p>
-  <p>İndirilen harita verisi, pencere ayarları ve hata günlüğü yalnızca bilgisayarındaki <code>%LOCALAPPDATA%\GeoAsistan</code> klasöründe tutulur. Klasörü silersen hepsi gider.</p>
+  <p>İndirilen harita verisi, pencere ve yapay zekâ ayarların, kaydettiğin yerler ve hata günlüğü yalnızca bilgisayarındaki <code>%LOCALAPPDATA%\GeoAsistan</code> (Pardus’ta <code>~/.local/share/GeoAsistan</code>) klasöründe tutulur. Klasörü silersen hepsi gider.</p>
   <h2>Bize yazarsan</h2>
   <p>E-posta gönderdiğinde adresini ve yazdıklarını yalnızca sana yanıt vermek için kullanırız. Hukuki sebep, KVKK madde 5/2 (f) uyarınca başvurunu yanıtlamadaki meşru menfaattir. Yazışmayı konu kapandıktan sonra sileriz, istersen daha önce sildirebilirsin. Üçüncü kişilere vermeyiz.</p>
   <h2>Hakların</h2>
