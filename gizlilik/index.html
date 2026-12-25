@@ -41,7 +41,7 @@
 <main id="icerik" tabindex="-1">
 <section class="sayfa-bas"><div class="ic"><h1>Gizlilik ve KVKK aydınlatma metni</h1><p class="giris">Kısaca: hesap açmazsın, çerez kullanmayız, seni izlemeyiz. Uygulamaya yazdıkların bize ulaşmaz. Yapay zekâ varsayılan olarak kendi bilgisayarında çalışır.</p></div></section>
 <div class="ic metin">
-  <p>Son güncelleme: 24 Aralık 2026</p>
+  <p>Son güncelleme: 25 Aralık 2026</p>
   <h2>Veri sorumlusu</h2>
   <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında veri sorumlusu: Mustafa İ. Kurt. İletişim: <a href="mailto:yumustafa74@gmail.com">yumustafa74@gmail.com</a>.</p>
   <h2>Bu web sitesi</h2>
@@ -55,6 +55,9 @@
       <tr><th scope="row">Nominatim (OpenStreetMap Vakfı)</th><td>Aradığın yerin adı</td><td>Koordinatını bulmak</td></tr>
       <tr><th scope="row">Overpass sunucuları (overpass-api.de, private.coffee, kumi.systems)</th><td>Bölgenin koordinatları, yapı türü</td><td>Yol, yapı ve arazi verisi</td></tr>
       <tr><th scope="row">Open-Meteo</th><td>Bölgenin koordinatları</td><td>Hava, güneş ve rüzgâr</td></tr>
+      <tr><th scope="row">Element 84 Earth Search ve Copernicus Sentinel arşivi (AWS)</th><td>İncelediğin alanın koordinatları, tarih aralığı</td><td>Yalnızca uydu araçlarını kullanırsan</td></tr>
+      <tr><th scope="row">ESA WorldCover (AWS)</th><td>Alanın bulunduğu harita karosu</td><td>Yalnızca sınıflandırma ve model karşılaştırma</td></tr>
+      <tr><th scope="row">Kendi yazdığın sensör adresi</th><td>Ek bilgi gönderilmez</td><td>Yalnızca Canlı sekmesine adres yazarsan</td></tr>
       <tr><th scope="row">USGS</th><td>Bölgenin koordinatları</td><td>Deprem kayıtları</td></tr>
       <tr><th scope="row">OpenFreeMap, Amazon Web Services</th><td>Baktığın harita bölümü</td><td>Harita ve yükseklik görüntüsü</td></tr>
       <tr><th scope="row">Bu site (GitHub Pages)</th><td>Ek bilgi gönderilmez</td><td>Yer arama servisinin güncel adresini öğrenmek</td></tr>
@@ -66,6 +69,7 @@
   <p><strong>Claude (isteğe bağlı).</strong> Kendi Anthropic hesabının anahtarını girip Claude’u seçersen yazışman ve harita sonuçların yanıt üretmek için Anthropic’in yurt dışındaki sunucularına gider. Bu hizmeti kendi hesabınla, Anthropic’in <a href="https://www.anthropic.com/legal/commercial-terms">koşulları</a> ve <a href="https://www.anthropic.com/legal/privacy">gizlilik politikası</a> altında kullanırsın. Anthropic, kullanılan modele göre içeriği güvenlik amacıyla 30 güne kadar saklar. Ayarlardan başka seçeneğe geçtiğinde gönderim durur.</p>
   <p>API anahtarın Windows’ta hesabına özel şifrelenerek yalnızca bilgisayarında saklanır, ayarlardan silebilirsin. Pardus sürümünde ortak kullanılan akıllı tahtalar düşünülerek diske hiç yazılmaz, uygulama kapanınca silinir. Anahtar bize ulaşmaz. Sohbet geçmişi diske yazılmaz, uygulama kapanınca silinir.</p>
   <h3>Bilgisayarında kalanlar</h3>
+  <p>Eklediğin harita dosyaları (GeoJSON, Shapefile, GeoTIFF, CSV) bilgisayarında işlenir, hiçbir sunucuya gönderilmez ve kapatınca bellekten silinir. Claude’u seçtiysen ve yapay zekâya katmanlarını sorarsan katman adları, sütun adları ve sayısal özetler de Anthropic’e gider. Sensör ölçümleri yalnızca bellekte tutulur.</p>
   <p>Uygulama cihazının konumunu istemez. Bir yeri “burada” diye sorduğunda haritada tıkladığın nokta kullanılır. Soru alanına ad, telefon ya da kimlik numarası gibi kişisel bilgi yazma.</p>
   <p>İndirilen harita verisi, pencere ve yapay zekâ ayarların, kaydettiğin yerler ve hata günlüğü yalnızca bilgisayarındaki <code>%LOCALAPPDATA%\GeoAsistan</code> (Pardus’ta <code>~/.local/share/GeoAsistan</code>) klasöründe tutulur. Klasörü silersen hepsi gider.</p>
   <h2>Bize yazarsan</h2>
