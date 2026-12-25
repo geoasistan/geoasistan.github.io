@@ -61,12 +61,26 @@
   <img loading="lazy" src="../varlik/ndvi-1080.webp" srcset="../varlik/ndvi-1080.webp 1080w, ../varlik/ndvi-1800.webp 1800w" sizes="(max-width:900px) 94vw, 680px" width="1080" height="608" alt="Bitki örtüsü (NDVI) haritası: yeşil alanlar ve baraj gölü.">
 </div></section>
 <section class="satir"><div class="ic iki ters">
-  <div><h2>Arazi örtüsü ve değişim</h2><p>Makine öğrenmesi araziyi ağaçlık, tarım, yapılaşmış, çıplak ve su olarak sınıflandırır, emin olmadığı yerleri belirsizlik haritasında gösterir. İki tarih arasındaki değişimi bulup PDF rapor hazırlar. Laboratuvar sekmesi beş modeli aynı veride karşılaştırır.</p><p>Referans 2021 tarihli ESA WorldCover haritasıdır. Sonuçlar ön tespittir, sahada doğrulanmalıdır.</p></div>
+  <div><h2>Arazi örtüsü ve değişim</h2><p>Makine öğrenmesi araziyi ağaçlık, tarım, yapılaşmış, çıplak ve su olarak sınıflandırır, emin olmadığı yerleri belirsizlik haritasında gösterir. İki tarih arasındaki değişimi bulup PDF rapor hazırlar. Kendi eğitim alanını çizip sekiz modele kadar aynı veride sınayabilirsin.</p><p>Referans 2021 tarihli ESA WorldCover haritasıdır. Sonuçlar ön tespittir, sahada doğrulanmalıdır.</p></div>
   <img loading="lazy" src="../varlik/sinif-1080.webp" srcset="../varlik/sinif-1080.webp 1080w, ../varlik/sinif-1800.webp 1800w" sizes="(max-width:900px) 94vw, 680px" width="1080" height="608" alt="Arazi örtüsü sınıflandırması: su, şehir, tarım ve ağaçlık alanlar farklı renklerde.">
 </div></section>
 <section class="satir"><div class="ic iki">
   <div><h2>Kendi dosyaların ve analiz</h2><p>GeoJSON, Shapefile, GeoTIFF ve CSV ekle; dosyalar bilgisayarından çıkmaz. Opaklığı ayarla, filtrele, öznitelik tablosunu aç, uzaklık ve alan ölç, koordinat sistemini dönüştür, harita çıktısı al.</p><p>Tampon bölge, nokta sayma, eğim, raster hesabı, senaryo, su seviyesi, canlı sensör ve 3B binalar da burada.</p></div>
   <img loading="lazy" src="../varlik/bina-1080.webp" srcset="../varlik/bina-1080.webp 1080w, ../varlik/bina-1800.webp 1800w" sizes="(max-width:900px) 94vw, 680px" width="1080" height="608" alt="Konya merkezinin üç boyutlu bina görünümü.">
+</div></section>
+<section id="yeni"><div class="ic metin genis">
+  <h2>4.0 ile gelenler</h2>
+  <h3>Harita, proje ve veri</h3>
+  <ul><li>Nokta, çizgi ve poligon çizimi, köşe düzenleme, katman grupları, geri al ve yinele</li><li>Birden fazla proje: kaydet, aç, dosyaya aktar</li><li>KML, KMZ, GML, GeoPackage, WMS, WMTS, WFS ve XYZ</li><li>İl ve ilçe sınırları, veri kalitesi denetimi</li><li>Karanlık tema, kısayollar, eklentiler</li></ul>
+  <h3>Analiz ve arazi</h3>
+  <ul><li>Kesişim, birleşim, fark, tampon, yoğunluk, çok ölçütlü karar analizi</li><li>Eğim, bakı, eş yükselti, arazi kesiti, görüş alanı, havza</li><li>Rota, tahliye güzergâhı, hastane ve okul erişimi</li></ul>
+  <h3>Uydu ve model doğrulama</h3>
+  <ul><li>SAVI, EVI, NDMI, yüzey sıcaklığı ve radar görüntüsü</li><li>Orman, yapılaşma, tarım, su ve kıyı çizgisi değişimi</li><li>Rastgele orman, destek vektör makinesi, gradyan artırma ve küçük bir evrişimli ağ; F1, IoU, ROC-AUC, hata ve belirsizlik haritası</li></ul>
+  <h3>Afet, tarım, iklim ve senaryolar</h3>
+  <ul><li>Sel, heyelan ve yangın riski, kuraklık, deprem maruziyeti, nüfus yoğunluğu</li><li>Sulama ve verimlilik göstergeleri, toprak özellikleri, iklim geçmişi ve model senaryoları</li><li>Şehirleşme, su seviyesi ve yangın yayılımı simülasyonları</li></ul>
+  <h3>Yapay zekâ ve rapor</h3>
+  <p>“Bursa’daki şehirleşme değişimini incele” yaz; hesabı harita motoru yapsın, yapay zekâ sonucu anlatsın. Sonuçlar PDF, Excel ve CSV olarak alınır. İngilizce seçeneği yalnızca menüleri çevirir.</p>
+  <p>Bunlar açık veriden yapılan ön elemelerdir. Deprem zamanı tahmin edilmez, simülasyonlar gelecek tahmini değildir.</p>
 </div></section>
 <section class="son"><div class="ic"><h2>Kendi şehrinde dene</h2><p class="eylem"><a class="dugme" href="../indir/">Ücretsiz indir</a></p></div></section>
 

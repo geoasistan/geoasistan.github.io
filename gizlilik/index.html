@@ -54,9 +54,15 @@
     <tbody>
       <tr><th scope="row">Nominatim (OpenStreetMap Vakfı)</th><td>Aradığın yerin adı</td><td>Koordinatını bulmak</td></tr>
       <tr><th scope="row">Overpass sunucuları (overpass-api.de, private.coffee, kumi.systems)</th><td>Bölgenin koordinatları, yapı türü</td><td>Yol, yapı ve arazi verisi</td></tr>
-      <tr><th scope="row">Open-Meteo</th><td>Bölgenin koordinatları</td><td>Hava, güneş ve rüzgâr</td></tr>
+      <tr><th scope="row">Open-Meteo</th><td>Bölgenin koordinatları, tarih aralığı</td><td>Hava, güneş, rüzgâr, kuraklık ve iklim araçları</td></tr>
       <tr><th scope="row">Element 84 Earth Search ve Copernicus Sentinel arşivi (AWS)</th><td>İncelediğin alanın koordinatları, tarih aralığı</td><td>Yalnızca uydu araçlarını kullanırsan</td></tr>
-      <tr><th scope="row">ESA WorldCover (AWS)</th><td>Alanın bulunduğu harita karosu</td><td>Yalnızca sınıflandırma ve model karşılaştırma</td></tr>
+      <tr><th scope="row">ESA WorldCover (AWS)</th><td>Alanın bulunduğu harita karosu</td><td>Sınıflandırma, değişim tespiti ve model karşılaştırma</td></tr>
+      <tr><th scope="row">Microsoft Planetary Computer (ABD)</th><td>İncelediğin alanın koordinatları, tarih aralığı</td><td>Yalnızca radar ve yüzey sıcaklığı görüntüsü</td></tr>
+      <tr><th scope="row">Copernicus Data Space kataloğu</th><td>Alanın koordinatları, tarih aralığı</td><td>Yalnızca katalog araması yaparsan</td></tr>
+      <tr><th scope="row">geoBoundaries (dosyalar GitHub üzerinden iner)</th><td>Ek bilgi gönderilmez</td><td>İl ve ilçe sınırlarını eklemek</td></tr>
+      <tr><th scope="row">WorldPop (İngiltere)</th><td>Ek bilgi gönderilmez; Türkiye dosyası bir kez iner</td><td>Nüfus yoğunluğu</td></tr>
+      <tr><th scope="row">ISRIC SoilGrids (Hollanda)</th><td>Alanın orta noktasının koordinatı</td><td>Yalnızca toprak özelliklerini istersen</td></tr>
+      <tr><th scope="row">Senin eklediğin harita servisleri (WMS, WMTS, WFS, XYZ)</th><td>Baktığın harita bölümü</td><td>Yalnızca adresini sen yazarsan; o servisin kendi koşulları geçerlidir</td></tr>
       <tr><th scope="row">Kendi yazdığın sensör adresi</th><td>Ek bilgi gönderilmez</td><td>Yalnızca Canlı sekmesine adres yazarsan</td></tr>
       <tr><th scope="row">USGS</th><td>Bölgenin koordinatları</td><td>Deprem kayıtları</td></tr>
       <tr><th scope="row">OpenFreeMap, Amazon Web Services</th><td>Baktığın harita bölümü</td><td>Harita ve yükseklik görüntüsü</td></tr>
@@ -69,9 +75,10 @@
   <p><strong>Claude (isteğe bağlı).</strong> Kendi Anthropic hesabının anahtarını girip Claude’u seçersen yazışman ve harita sonuçların yanıt üretmek için Anthropic’in yurt dışındaki sunucularına gider. Bu hizmeti kendi hesabınla, Anthropic’in <a href="https://www.anthropic.com/legal/commercial-terms">koşulları</a> ve <a href="https://www.anthropic.com/legal/privacy">gizlilik politikası</a> altında kullanırsın. Anthropic, kullanılan modele göre içeriği güvenlik amacıyla 30 güne kadar saklar. Ayarlardan başka seçeneğe geçtiğinde gönderim durur.</p>
   <p>API anahtarın Windows’ta hesabına özel şifrelenerek yalnızca bilgisayarında saklanır, ayarlardan silebilirsin. Pardus sürümünde ortak kullanılan akıllı tahtalar düşünülerek diske hiç yazılmaz, uygulama kapanınca silinir. Anahtar bize ulaşmaz. Sohbet geçmişi diske yazılmaz, uygulama kapanınca silinir.</p>
   <h3>Bilgisayarında kalanlar</h3>
-  <p>Eklediğin harita dosyaları (GeoJSON, Shapefile, GeoTIFF, CSV) bilgisayarında işlenir, hiçbir sunucuya gönderilmez ve kapatınca bellekten silinir. Claude’u seçtiysen ve yapay zekâya katmanlarını sorarsan katman adları, sütun adları ve sayısal özetler de Anthropic’e gider. Sensör ölçümleri yalnızca bellekte tutulur.</p>
+  <p>Eklediğin harita dosyaları (GeoJSON, Shapefile, GeoTIFF, CSV, KML, GML, GeoPackage) bilgisayarında işlenir ve hiçbir sunucuya gönderilmez. Kendin proje olarak kaydetmezsen kapatınca bellekten silinir. Claude’u seçtiysen ve yapay zekâya soru sorarsan katman adları, sütun adları, sayısal özetler ve o projede yaptığın son analizlerin kısa sonuçları da Anthropic’e gider. Sensör ölçümleri yalnızca bellekte tutulur.</p>
   <p>Uygulama cihazının konumunu istemez. Bir yeri “burada” diye sorduğunda haritada tıkladığın nokta kullanılır. Soru alanına ad, telefon ya da kimlik numarası gibi kişisel bilgi yazma.</p>
-  <p>İndirilen harita verisi, pencere ve yapay zekâ ayarların, kaydettiğin yerler ve hata günlüğü yalnızca bilgisayarındaki <code>%LOCALAPPDATA%\GeoAsistan</code> (Pardus’ta <code>~/.local/share/GeoAsistan</code>) klasöründe tutulur. Klasörü silersen hepsi gider.</p>
+  <p>İndirilen harita verisi, pencere ve yapay zekâ ayarların, kaydettiğin yerler ve hata günlüğü yalnızca bilgisayarındaki <code>%LOCALAPPDATA%\GeoAsistan</code> (Pardus’ta <code>~/.local/share/GeoAsistan</code>) klasöründe tutulur. Kaydettiğin projeler, yer işaretleri ve görünüm ayarları uygulama penceresinin tarayıcı verisinde durur (bu klasörün içinde; uygulama Firefox ya da başka bir sekmede açıldıysa o tarayıcının site verisinde). Ortak bilgisayarda kişisel veri içeren proje kaydetme. Klasörü silersen klasördekiler gider.</p>
+  <p><strong>Eklentiler.</strong> Kendi eklediğin eklenti dosyası uygulamanın tüm verisine erişebilir ve internete bilgi gönderebilir. Yalnızca güvendiğin eklentiyi yükle.</p>
   <h2>Bize yazarsan</h2>
   <p>E-posta gönderdiğinde adresini ve yazdıklarını yalnızca sana yanıt vermek için kullanırız. Hukuki sebep, KVKK madde 5/2 (f) uyarınca başvurunu yanıtlamadaki meşru menfaattir. Yazışmayı konu kapandıktan sonra sileriz, istersen daha önce sildirebilirsin. Üçüncü kişilere vermeyiz.</p>
   <h2>Hakların</h2>
