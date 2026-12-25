@@ -29,4 +29,19 @@
     });
     liste.hidden = false; sec(sekmeler[0]);
   }
+
+  // Kahramandaki kutu örnek soruları yazar; hareket istemeyenlerde ilk soru sabit kalır
+  const soru = document.querySelector('.soru');
+  if (soru && !matchMedia('(prefers-reduced-motion:reduce)').matches) {
+    const sorular = [soru.textContent, 'Bursa’da şehirleşme nasıl değişti?', 'Karapınar’da güneş santrali olur mu?', 'Eskişehir’e AVM dikeceğim, nereye koysam?'];
+    let i = 0, n = sorular[0].length, sil = true;
+    const adim = () => {
+      n += sil ? -2 : 1; n = Math.max(0, n);
+      soru.textContent = sorular[i].slice(0, n) || '\u200b';
+      let bekle = sil ? 18 : 48;
+      if (sil && !n) { sil = false; i = (i + 1) % sorular.length; bekle = 350; } else if (!sil && n >= sorular[i].length) { sil = true; bekle = 2600; }
+      setTimeout(adim, document.hidden ? 1000 : bekle);
+    };
+    setTimeout(adim, 2600);
+  }
 }
